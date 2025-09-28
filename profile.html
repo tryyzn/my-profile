@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+</head>
+<body>
+    <!-- Tag <h1> digunakan untuk judul utama -->
+    <h1>Profil Pribadi</h1>
+
+    <div>
+        <!-- Tag <img> untuk menampilkan gambar (foto profil) -->
+        <img src="image.jpg" alt="Foto Profil" width="200">
+
+        <!-- Tag <video> untuk menampilkan video perkenalan -->
+        <video width="320" height="240" controls>
+            <source src="video-perkenalan.mp4" type="video/mp4">
+            Browser anda tidak mendukung video.
+        </video>
+    </div>
+  <!-- Tentang Saya -->
+    <div>
+        <h2>About Me</h2>
+        <p>Halo! Saya adalah Tary seorang mahasiswa angkatan 2023 jurusan Teknologi Informasi di Fakultas Informatika, Telkom University.</p>
+    </div>
+
+    <!-- Menggunakan tabel untuk menampilkan keterampilan -->
+    <div>
+        <h2>Keterampilan</h2>
+        <table border="1">
+            <!-- Tag <tr> = baris tabel, <th> = judul kolom, <td> = isi tabel -->
+            <tr>
+                <th>Keterampilan</th>
+                <th>Tingkat</th>
+            </tr>
+            <tr>
+                <td>HTML/CSS</td>
+                <td>Pemula</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Pemula</td>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td>Pemula</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- Formulir Hubungi Saya -->
+    <div>
+        <h2>Hubungi Saya</h2>
+        <!-- Tag <form> digunakan untuk membuat form input -->
+        <form action="#" method="post">
+            <!-- Input teks untuk nama -->
+            <label for="nama">Nama:</label><br>
+            <input type="text" id="nama" name="nama"><br><br>
+
+            <!-- Input email -->
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"><br><br>
+
+            <!-- Textarea untuk pesan -->
+            <label for="pesan">Pesan:</label><br>
+            <textarea id="pesan" name="pesan" rows="4" cols="30"></textarea><br><br>
+
+            <!-- Button untuk submit form -->
+            <button type="submit">Kirim Pesan</button>
+        </form>
+    </div>
+
+    <!-- Link anchor ke media sosial -->
+    <div>
+        <h2>Media Sosial</h2>
+        <a href="https://linkedin.com" target="_blank">LinkedIn</a> | 
+        <a href="https://github.com" target="_blank">GitHub</a> | 
+        <a href="https://twitter.com" target="_blank">Twitter</a>
+    </div>
+</body>
+</html>
